@@ -5,8 +5,8 @@ import datetime as dt
 import re
 from datetime import timedelta, date
 
-from sheets.generate_parquet import generate_parquet_analytics
-from sheets.generate_sheets import generate_analytics_sheets
+from generate.generate_parquet import generate_parquet_analytics
+from generate.generate_sheets import generate_analytics_sheets
 # ANALYTICS MENSAL PARA FIXO E VARIAVEL
 
 def explore_cust_analytics(df):
@@ -61,7 +61,7 @@ def explore_cust_analytics(df):
         valor_nov   = [0.0] #get_valor_custo(df, rw[0], list_dt[10][0])# dt.date.strftime(param,,"%Y-%m-%d")) #.sort_values("valor_custo", ascending=False) df[["valor_custo"]][ (df['classificacao_custo']=='fixo') & (df['tipo_custo_alt']==rw[0])&(pd.to_datetime(df['dt_mes_base'])=='2024-11-01')].sum().values.tolist() #.sort_values("valor_custo", ascending=False)
         valor_dez   = [0.0] #get_valor_custo(df, rw[0], list_dt[11][0])# dt.date.strftime(param,,"%Y-%m-%d")) #.sort_values("valor_custo", ascending=False) df[["valor_custo"]][ (df['classificacao_custo']=='fixo') & (df['tipo_custo_alt']==rw[0])&(pd.to_datetime(df['dt_mes_base'])=='2024-12-01')].sum().values.tolist() #.sort_values("valor_custo", ascending=False)
 
-        print(valor_jan, valor_fev)
+        # print(valor_jan, valor_fev)
         ar=[rw[0],valor_sum_anual[0],valor_med_anual,valor_jan[0],valor_fev[0],valor_mar[0],valor_abr[0],valor_mai[0],valor_jun[0],valor_jul[0],valor_ago[0],valor_set[0],valor_out[0],valor_nov[0], valor_dez[0]]
 
         # print(f"DEBUG: ARRAY TIPO CUSTO: {ar}")

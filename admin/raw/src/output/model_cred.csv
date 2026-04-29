@@ -1,222 +1,280 @@
-dt_credito,descricao,valor_credito,data_base
-2024-12-12,Aws Brazil,19.43,2025-01-01
-2024-12-12,Aws Brazil,20.13,2025-01-01
-2024-12-24,Ebn         *spotify,21.9,2025-01-01
-2025-01-01,Google Cloud 77d2qw,49.53,2025-01-01
-2025-01-02,Netflix Entretenimento,20.9,2025-01-01
-2025-01-02,Aws Brazil,21.19,2025-01-01
-2025-01-05,The Walt Disney Company,43.9,2025-01-01
-2025-01-06,Google One Ai Premium,96.99,2025-01-01
-2024-12-23,Lojas Iplace      01/10,300.0,2025-01-01
-2024-12-26,Seg Cartao Protegido,15.58,2025-01-01
-2024-09-21,Localiza Rac Agmtz04/06,54.86,2025-01-01
-2025-01-12,Dl*google Youtub,24.9,2025-02-01
-2025-01-25,Ebn*spotify,21.9,2025-02-01
-2025-01-29,Unidas Locadora Sa,229.98,2025-02-01
-2025-01-29,Unidas Locadora Sa,-229.98,2025-02-01
-2025-02-01,Google Cloud Vpvrnt,52.71,2025-02-01
-2025-02-02,Aws Brazil,20.8,2025-02-01
-2025-02-02,Netflix.com,20.9,2025-02-01
-2025-02-05,The Walt Disney Company,43.9,2025-02-01
-2025-02-06,Google One,96.99,2025-02-01
-2025-02-07,Localiza          01/03,209.94,2025-02-01
-2024-12-23,Lojas Iplace      02/10,300.0,2025-02-01
-2025-01-29,Seg Cartao Protegido,15.58,2025-02-01
-2025-01-30,Unidas Locadora Qt01/03,80.08,2025-02-01
-2025-01-31,Auto Posto Brasil,64.1,2025-02-01
-2025-01-31,Franciscojosede,20.0,2025-02-01
-2025-02-01,Cpimw             01/03,80.68,2025-02-01
-2024-09-21,Localiza Rac Agmtz05/06,54.86,2025-02-01
-2025-02-07,Localiza          02/03,209.94,2025-03-01
-2025-02-07,Localiza,-0.02,2025-03-01
-2025-02-10,Localiza          01/03,69.99,2025-03-01
-2025-02-10,Google Youtube,24.9,2025-03-01
-2025-02-11,Localiza,55.95,2025-03-01
-2025-02-22,Localiza,16.66,2025-03-01
-2025-02-24,Ebn         *spotify,21.9,2025-03-01
-2025-02-27,Localiza - Multas Tran,136.67,2025-03-01
-2025-03-01,Google Cloud 9tprmc,45.0,2025-03-01
-2025-03-02,Netflix Entretenimento,20.9,2025-03-01
-2025-03-02,Aws Brazil,19.92,2025-03-01
-2025-03-05,The Walt Disney Company,43.9,2025-03-01
-2025-03-06,Google One,96.99,2025-03-01
-2024-12-23,Lojas Iplace      03/10,300.0,2025-03-01
-2025-01-30,Unidas Locadora Qt02/03,80.08,2025-03-01
-2025-02-01,Cpimw             02/03,80.68,2025-03-01
-2025-02-01,Cpimw,-0.04,2025-03-01
-2025-02-10,Templu Do Hamburguer It,255.0,2025-03-01
-2025-02-10,Atacadao          01/03,166.68,2025-03-01
-2025-02-11,Posto Presidente Jk,126.22,2025-03-01
-2025-02-20,Seg Cartao Protegido,15.58,2025-03-01
-2024-09-21,Localiza Rac Agmtz06/06,54.86,2025-03-01
-2025-02-07,Localiza          03/03,209.94,2025-04-01
-2025-02-10,Localiza,-0.04,2025-04-01
-2025-02-10,Localiza          02/03,69.99,2025-04-01
-2025-03-10,Dl*google Youtub,24.9,2025-04-01
-2025-03-24,Ebanx*spotify,21.9,2025-04-01
-2025-04-01,Dl*google Cloud,49.27,2025-04-01
-2025-04-02,Netflix.com,20.9,2025-04-01
-2025-04-02,Aws Brazil,19.96,2025-04-01
-2025-04-05,The Walt Disney Company,43.9,2025-04-01
-2025-04-06,Dl*google Google,96.99,2025-04-01
-2024-12-23,Lojas Iplace      04/10,300.0,2025-04-01
-2025-01-30,Unidas Locadora Qt03/03,80.08,2025-04-01
-2025-02-01,Cpimw             03/03,80.68,2025-04-01
-2025-02-10,Atacadao,-0.04,2025-04-01
-2025-02-10,Atacadao          02/03,166.68,2025-04-01
-2025-03-16,Rs Avila,100.15,2025-04-01
-2025-03-27,Seg Cartao Protegido,15.58,2025-04-01
-2024-12-23,Lojas Iplace      05/10,300.0,2025-05-01
-2025-02-10,Atacadao          03/03,166.68,2025-05-01
-2025-04-14,Pix Sbf Comercio D01/03,55.7,2025-05-01
-2025-04-28,Seg Cartao Protegido,15.58,2025-05-01
-2025-04-30,48.440.591 S-ct On01/05,450.0,2025-05-01
-2025-02-10,Localiza          03/03,69.99,2025-05-01
-2025-04-10,Dl*google Youtub,24.9,2025-05-01
-2025-04-25,Ebn*spotify,21.9,2025-05-01
-2025-05-01,Dl*google Cloud,47.24,2025-05-01
-2025-05-02,Netflix.com,20.9,2025-05-01
-2025-05-02,Aws Brazil,19.96,2025-05-01
-2025-05-05,The Walt Disney Company,43.9,2025-05-01
-2025-05-08,Dl *google Google One ,96.99,2025-05-01
-2025-05-12,Dl     *google Youtube,26.9,2025-06-01
-2025-05-19,Certificador*0003 01/05,54.98,2025-06-01
-2025-05-24,Ebn*spotify,21.9,2025-06-01
-2025-05-28,Localiza,80.56,2025-06-01
-2025-06-01,Google Cloud Vv37n7,48.05,2025-06-01
-2025-06-02,Netflix Entretenimento,20.9,2025-06-01
-2025-06-02,Aws Brazil,19.59,2025-06-01
-2025-06-05,The Walt Disney Company,43.9,2025-06-01
-2025-06-06,Google One,96.99,2025-06-01
-2025-06-07,Iof Compra Internaciona,2.08,2025-06-01
-2024-12-23,Lojas Iplace      06/10,300.0,2025-06-01
-2025-04-14,Pix Sbf Comercio D02/03,55.7,2025-06-01
-2025-04-30,48.440.591 S-ct On02/05,450.0,2025-06-01
-2025-05-10,Hna               01/07,72.05,2025-06-01
-2025-05-29,Seg Cartao Protegido,15.58,2025-06-01
-2025-05-31,Aluguel Localiza  01/03,84.96,2025-06-01
-2025-06-01,Aluguel Localiza  01/03,61.03,2025-06-01
-2025-06-06,Openai,59.4,2025-06-01
-2024-12-23,Lojas Iplace      07/10,300.0,2025-07-01
-2025-04-14,Pix Sbf Comercio D03/03,55.7,2025-07-01
-2025-04-30,48.440.591 S-ct On03/05,450.0,2025-07-01
-2025-05-10,Hna               02/07,72.05,2025-07-01
-2025-05-10,Hna,-0.3,2025-07-01
-2025-05-31,Aluguel Localiza  02/03,84.96,2025-07-01
-2025-06-01,Aluguel Localiza  02/03,61.03,2025-07-01
-2025-06-01,Aluguel Localiza,-0.04,2025-07-01
-2025-06-26,Seg Cartao Protegido,15.58,2025-07-01
-2025-06-26,Fas Sushi Bar E Res,229.7,2025-07-01
-2025-05-19,Certificador*0003 02/05,54.98,2025-07-01
-2025-06-10,Google Youtube,26.9,2025-07-01
-2025-06-24,Ebn*spotify,21.9,2025-07-01
-2025-06-26,Localiza          01/03,89.57,2025-07-01
-2025-07-01,Dl *google Cloud 9g8vs,46.7,2025-07-01
-2025-07-01,Aws Brazil,19.13,2025-07-01
-2025-07-02,Netflix.com,20.9,2025-07-01
-2025-07-05,The Walt Disney Company,43.9,2025-07-01
-2025-07-06,Google One,96.99,2025-07-01
-2025-05-19,Certificador*0003 03/05,54.98,2025-08-01
-2025-06-26,Localiza          02/03,89.57,2025-08-01
-2025-06-26,Localiza,-0.04,2025-08-01
-2025-07-10,Dl*google Youtub,26.9,2025-08-01
-2025-07-18,Localiza,40.59,2025-08-01
-2025-07-19,Aluguel Localiza,61.54,2025-08-01
-2025-07-24,Ebn*spotify,21.9,2025-08-01
-2025-08-01,Google Cloud 4prcc9,46.92,2025-08-01
-2025-08-01,Aws Brazil,19.11,2025-08-01
-2025-08-02,Netflix.com,20.9,2025-08-01
-2025-08-03,Unidas Locadora Sa01/04,73.22,2025-08-01
-2025-08-03,Unidas Locadora Sa,-0.09,2025-08-01
-2025-08-03,Unidas Locadora Sa,-292.79,2025-08-01
-2025-08-03,Unidas Locadora Sa02/04,73.22,2025-08-01
-2025-08-03,Unidas Locadora Sa03/04,73.22,2025-08-01
-2025-08-03,Unidas Locadora Sa04/04,73.22,2025-08-01
-2025-08-05,The Walt Disney Company,46.9,2025-08-01
-2025-08-06,Dl *google Google One,96.99,2025-08-01
-2025-08-09,Localiza,49.1,2025-08-01
-2024-12-23,Lojas Iplace      08/10,300.0,2025-08-01
-2025-04-30,48.440.591 S-ct On04/05,450.0,2025-08-01
-2025-05-10,Hna               03/07,72.05,2025-08-01
-2025-05-31,Aluguel Localiza  03/03,84.96,2025-08-01
-2025-06-01,Aluguel Localiza  03/03,61.03,2025-08-01
-2025-07-29,Seg Cartao Protegido,15.58,2025-08-01
-2025-08-05,Drogaria Sao Paulo 194,119.39,2025-08-01
-2024-12-23,Lojas Iplace       (09/10),300.0,2025-09-01
-2025-04-14,48.440.591 S-ct On (05/05),450.0,2025-09-01
-2025-05-10,Hna                (04/07),72.05,2025-09-01
-2025-08-24,Ebanx*spotify,21.9,2025-09-01
-2025-09-01,Dl*google Cloud,47.54,2025-09-01
-2025-09-02,Netflix.com,20.9,2025-09-01
-2025-09-02,Aws Brazil,61.04,2025-09-01
-2025-09-05,the walt disney company (sao paulobr ,46.9,2025-09-01
-2025-09-06,Dl*google Google,26.9,2025-09-01
-2025-05-19,Certificador*0003 04/05,54.98,2025-09-01
-2025-06-26,Localiza           (03/03),89.57,2025-09-01
-2025-08-10,Localiza          01/04,125.01,2025-09-01
-2025-08-12,AutoPostoCristais      SAO PAULO     BR,63.79,2025-09-01
-2025-08-25,LOJAO DO BRASSAO PAULOBR 01/02,88.75,2025-09-01
-2025-08-26,PURA ONDA ARTIGOS ESPOSAO PAULOBR 01/02,134.95,2025-09-01
-2025-09-07,ATACADAOSAO PAULOBR 01/02,399.02,2025-09-01
-2025-09-06,DL *GOOGLE YouTube MemSAO PAULOBR,2.99,2025-09-01
-2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,154.91,2025-09-01
-2025-09-06,dl *google google onesao paulobr ,96.99,2025-09-01
-2025-08-29,seg cartao protegido ,15.58,2025-09-01
-2025-08-25, localiza bh br,-0.03,2025-09-01
-2025-10-06,Google YouTube MemberSAO PAULOBR,2.99,2025-10-01
-2025-10-05,THE WALT DISNEY COMPANY (SAO PAULOBR,46.9,2025-10-01
-2025-10-02,AWS BrazilSao PauloBR,182.02,2025-10-01
-2025-10-02,NETFLIX.COMSAO PAULOBR,20.9,2025-10-01
-2025-10-02,IOF INTERNACIONAL - Amazon web servicesaws.amazon.coUS,4.16,2025-10-01
-2025-10-02,Amazon web servicesaws.amazon.coUS,118.75,2025-10-01
-2025-10-02,AWS BrazilSao PauloBR,136.61,2025-10-01
-2025-10-01,DL *GOOGLE CLOUD DNJDPSao PabloBR,44.83,2025-10-01
-2025-09-30,SEG CARTAO PROTEGIDO,16.39,2025-10-01
-2025-09-24,EBN*SPOTIFYCURITIBABR,23.9,2025-10-01
-2025-09-18,LocalizaBHBR,226.33,2025-10-01
-2025-09-15,PAGAMENTO COM SALDO,-2273.74,2025-10-01
-2025-09-10,DL*GOOGLE YouTubSAO PAULOBR,26.9,2025-10-01
-2025-09-07,ATACADAOSAO PAULOBR 2/2,399.01,2025-10-01
-2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR 2/2,154.91,2025-10-01
-2025-08-26,PURA ONDA ARTIGOS ESPOSAO PAULOBR 2/2,134.95,2025-10-01
-2025-08-25,LOJAO DO BRASSAO PAULOBR 2/2,88.75,2025-10-01
-2025-08-10,Localiza               BH            BR 2/4,125.01,2025-10-01
-2025-05-19,CERTIFICADOR*0003      SAO PAULO     BR 5/5,54.98,2025-10-01
-2025-05-10,HNA                    SAO PAULO     BR 5/7,72.05,2025-10-01
-2024-12-23,LOJAS IPLACE           SAO PAULO     BR 10/10,300.0,2025-10-01
-2025-10-20,IOF INTERNACIONAL - WL *VUE*Testing Exam             US,19.91,2025-11-01
-2025-10-20,WL *VUE*Testing Exam             US,568.9,2025-11-01
-2025-10-20,MARGINALSAO PAULOBR,77.84,2025-11-01
-2025-10-20,ATACADAOSAO PAULOBR 1/2,199.38,2025-11-01
-2025-10-16,T S REFUGIO AUTO POSTOPIRAIBR,201.49,2025-11-01
-2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR 1/10,170.35,2025-11-01
-2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,201.98,2025-11-01
-2025-10-15,SEDUCTIONSAO PAULOBR 1/3,116.34,2025-11-01
-2025-10-15,AUTO POSTO PARQUE PIQUSAO PAULOBR,13.04,2025-11-01
-2025-10-15,PAGAMENTO COM SALDO,-2346.87,2025-11-01
-2025-10-14,IntegracaoSAO PAULOBR,155.06,2025-11-01
-2025-10-14,TREM DAS ONZE FESTASSAO PAULOBR,123.9,2025-11-01
-2025-10-14,HIP.BERGAMINI LJ 2SAO PAULOBR 1/2,120.34,2025-11-01
-2025-10-14,LocalizaBelo HorizontBR 1/3,74.72,2025-11-01
-2025-10-14,CEA TAM 330 ECPCSAO PAULOBR 1/2,53.87,2025-11-01
-2025-10-14,RI HAPPY BRINQUEDOS SASAO PAULOBR 1/4,55.01,2025-11-01
-2025-10-12,LOJAS AMERICANAS 246GUARULHOSBR,167.18,2025-11-01
-2025-10-11,AIRBNB * HMHR4MBSAO PAULOBR 1/6,203.13,2025-11-01
-2025-10-11,LINKEDINSAO PAULOBR,52.49,2025-11-01
-2025-10-10,Google YouTubeSAO PAULOBR,26.9,2025-11-01
-2025-10-09,IOF INTERNACIONAL – GITHUB   INC.GITHUB.COMUS,1.92,2025-11-01
-2025-10-09,GITHUB  INC.GITHUB.COMUS,54.83,2025-11-01
-2025-10-06,EDZJORNADAOSASCOBR 2/3,69.54,2025-11-01
-2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR 3/12,154.91,2025-11-01
-2025-08-10,Localiza               BH            BR 3/4,125.01,2025-11-01
-2025-05-10,HNA                    SAO PAULO     BR 6/7,72.05,2025-11-01
-2025-10-15,SEDUCTIONSAO PAULOBR 2/3,116.33,2025-12-01
-2025-10-14,HIP.BERGAMINI LJ 2SAO PAULOBR 2/2,120.33,2025-12-01
-2025-10-14,LocalizaBelo HorizontBR 2/3,74.72,2025-12-01
-2025-10-14,CEA TAM 330 ECPCSAO PAULOBR 2/2,53.87,2025-12-01
-2025-10-14,RI HAPPY BRINQUEDOS SASAO PAULOBR 2/4,54.99,2025-12-01
-2025-10-11,AIRBNB * HMHR4MBSAO PAULOBR 2/6,203.12,2025-12-01
-2025-10-06,EDZJORNADAOSASCOBR 3/3,69.54,2025-12-01
-2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR 4/12,154.91,2025-12-01
-2025-08-10,Localiza               BH            BR 4/4,125.01,2025-12-01
-2025-05-10,HNA                    SAO PAULO     BR 7/7,72.05,2025-12-01
+dt_credito,descricao,nome_arquivo,valor_credito,data_base
+2026-01-08,"GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_01.csv,57.0,2026-01-01
+2026-01-08,"IOF INTERNACIONAL - GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_01.csv,2.0,2026-01-01
+2026-01-08,Serasa ExperianSao PauloBR,credito_uniclass_signature_2026_01.csv,23.9,2026-01-01
+2026-01-06,Google OneSAO PAULOBR,credito_uniclass_signature_2026_01.csv,96.99,2026-01-01
+2026-01-06,DL*GOOGLE YouTubSAO PAULOBR,credito_uniclass_signature_2026_01.csv,2.99,2026-01-01
+2026-01-05,Turbi Fechamento da viSAO PAULOBR,credito_uniclass_signature_2026_01.csv,341.27,2026-01-01
+2026-01-05,THE WALT DISNEY COMPANY (SAO PAULOBR,credito_uniclass_signature_2026_01.csv,44.5,2026-01-01
+2026-01-02,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_01.csv,187.95,2026-01-01
+2026-01-02,NETFLIX.COMSAO PAULOBR,credito_uniclass_signature_2026_01.csv,20.9,2026-01-01
+2026-01-01,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_01.csv,150.4,2026-01-01
+2026-01-01,DL *GOOGLE CLOUD wTGCwSao PabloBR,credito_uniclass_signature_2026_01.csv,45.68,2026-01-01
+2025-12-31,ATACADAOSAO PAULOBR,credito_uniclass_signature_2026_01.csv,126.56,2026-01-01
+2025-12-31,LOCALIZA RAC ACTAT1SAO PAULOBR,credito_uniclass_signature_2026_01.csv,385.92,2026-01-01
+2025-12-30,DROGARIA SAO PAULO 194SAO PAULOBR,credito_uniclass_signature_2026_01.csv,99.02,2026-01-01
+2025-12-29,Turbi FechamentoSao PauloBR,credito_uniclass_signature_2026_01.csv,103.83,2026-01-01
+2025-12-27,TurbiSao PauloBR,credito_uniclass_signature_2026_01.csv,111.05,2026-01-01
+2025-12-27,5M COMERCIO ATACADISTASAO PAULOBR,credito_uniclass_signature_2026_01.csv,200.0,2026-01-01
+2025-12-27,FERNAO DIASSAO PAULOBR,credito_uniclass_signature_2026_01.csv,100.0,2026-01-01
+2025-12-26,TheBestAcaiVilaSAO PAULOBR,credito_uniclass_signature_2026_01.csv,14.54,2026-01-01
+2025-12-26,TheBestAcaiVilaSAO PAULOBR,credito_uniclass_signature_2026_01.csv,70.32,2026-01-01
+2025-12-25,ADEGA DA VILAMAIRIPORABR,credito_uniclass_signature_2026_01.csv,164.86,2026-01-01
+2025-12-24,EBN*SPOTIFYCURITIBABR,credito_uniclass_signature_2026_01.csv,23.9,2026-01-01
+2025-12-24,MARGINAL TIETE TATUAPESAO PAULOBR,credito_uniclass_signature_2026_01.csv,96.8,2026-01-01
+2025-12-24,REDE CONFIANCASAO PAULOBR,credito_uniclass_signature_2026_01.csv,110.0,2026-01-01
+2025-12-24,RW NEGOCIOS COMERCIAISGUARULHOSBR,credito_uniclass_signature_2026_01.csv,133.0,2026-01-01
+2025-12-24,BORALECOTIABR,credito_uniclass_signature_2026_01.csv,64.9,2026-01-01
+2025-12-24,LOJAS AMERICANAS 256GUARULHOSBR,credito_uniclass_signature_2026_01.csv,83.39,2026-01-01
+2025-12-24,HNA*OBOTICARIOGUARULHOSBR,credito_uniclass_signature_2026_01.csv,58.4,2026-01-01
+2025-12-24,CENTAURO CE187GUARULHOSBR,credito_uniclass_signature_2026_01.csv,60.03,2026-01-01
+2025-12-23,SEG CARTAO PROTEGIDO,credito_uniclass_signature_2026_01.csv,16.39,2026-01-01
+2025-12-22,TurbiSao PauloBR,credito_uniclass_signature_2026_01.csv,187.07,2026-01-01
+2025-12-18,DROGARIA SAO PAULO 194SAO PAULOBR,credito_uniclass_signature_2026_01.csv,121.16,2026-01-01
+2025-12-17,DROGASIL3462SAO PAULOBR,credito_uniclass_signature_2026_01.csv,73.75,2026-01-01
+2025-12-16,Turbi Fechamento da viSAO PAULOBR,credito_uniclass_signature_2026_01.csv,26.35,2026-01-01
+2025-12-15,PAGAMENTO COM SALDO,credito_uniclass_signature_2026_01.csv,-4731.01,2026-01-01
+2025-12-14,ENG CAETANO ALVARESSAO PAULOBR,credito_uniclass_signature_2026_01.csv,75.7,2026-01-01
+2025-12-12,TurbiSAO PAULOBR,credito_uniclass_signature_2026_01.csv,245.95,2026-01-01
+2025-12-12,TurbiSAO PAULOBR,credito_uniclass_signature_2026_01.csv,600.0,2026-01-01
+2025-12-10,DL*GOOGLE YouTubSAO PAULOBR,credito_uniclass_signature_2026_01.csv,26.9,2026-01-01
+2025-12-08,SHOPEE *HOUSEDESIGNFranco Da RocBR,credito_uniclass_signature_2026_01.csv,94.0,2026-01-01
+2025-12-06,MP*BMUTILIDADESSO PAULOBR,credito_uniclass_signature_2026_01.csv,185.0,2026-01-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_01.csv,30.71,2026-01-01
+2025-11-27,Turbi FechamentoSAO PAULOBR,credito_uniclass_signature_2026_01.csv,68.1,2026-01-01
+2025-11-24,TurbiSAO PAULOBR,credito_uniclass_signature_2026_01.csv,94.35,2026-01-01
+2025-11-15,HIP.BERGAMINI LJ 2SAO PAULOBR,credito_uniclass_signature_2026_01.csv,431.23,2026-01-01
+2025-11-13,LocalizaBelo HorizontBR,credito_uniclass_signature_2026_01.csv,171.51,2026-01-01
+2025-11-10,LOCALIZABELO HORIZONTBR,credito_uniclass_signature_2026_01.csv,140.02,2026-01-01
+2025-11-08,LocalizaBelo HorizontBR,credito_uniclass_signature_2026_01.csv,137.81,2026-01-01
+2025-10-27,GMP COMERCIO DE ROUPASGUARULHOSBR,credito_uniclass_signature_2026_01.csv,101.65,2026-01-01
+2025-10-27,FIRST CLASS SO MARCASGUARULHOSBR,credito_uniclass_signature_2026_01.csv,106.65,2026-01-01
+2025-10-27,VIA BRASIL FASHION COMGUARULHOSBR,credito_uniclass_signature_2026_01.csv,86.66,2026-01-01
+2025-10-27,NFS ZONA NORTEGUARULHOSBR,credito_uniclass_signature_2026_01.csv,100.0,2026-01-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_01.csv,170.33,2026-01-01
+2025-10-15,SEDUCTIONSAO PAULOBR,credito_uniclass_signature_2026_01.csv,116.33,2026-01-01
+2025-10-14,LocalizaBelo HorizontBR,credito_uniclass_signature_2026_01.csv,74.72,2026-01-01
+2025-10-14,RI HAPPY BRINQUEDOS SASAO PAULOBR,credito_uniclass_signature_2026_01.csv,54.99,2026-01-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_01.csv,154.91,2026-01-01
+2026-02-08,"GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_02.csv,55.5,2026-02-01
+2026-02-08,"IOF INTERNACIONAL - GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_02.csv,1.94,2026-02-01
+2026-02-08,Serasa ExperianSao PauloBR,credito_uniclass_signature_2026_02.csv,23.9,2026-02-01
+2026-02-06,Google OneSAO PAULOBR,credito_uniclass_signature_2026_02.csv,96.99,2026-02-01
+2026-02-06,DL*GOOGLE YouTubSAO PAULOBR,credito_uniclass_signature_2026_02.csv,2.99,2026-02-01
+2026-02-05,Globo GloboplayRJBR,credito_uniclass_signature_2026_02.csv,22.9,2026-02-01
+2026-02-05,THE WALT DISNEY COMPANY (SAO PAULOBR,credito_uniclass_signature_2026_02.csv,44.5,2026-02-01
+2026-02-02,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_02.csv,179.55,2026-02-01
+2026-02-02,NETFLIX.COMSAO PAULOBR,credito_uniclass_signature_2026_02.csv,20.9,2026-02-01
+2026-02-01,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_02.csv,148.11,2026-02-01
+2026-02-01,DL *GOOGLE CLOUD 4GCSzSao PabloBR,credito_uniclass_signature_2026_02.csv,47.41,2026-02-01
+2026-01-27,Turbi Multa J005796575Sao PauloBR,credito_uniclass_signature_2026_02.csv,156.19,2026-02-01
+2026-01-24,EBN*SPOTIFYCURITIBABR,credito_uniclass_signature_2026_02.csv,23.9,2026-02-01
+2026-01-23,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_02.csv,132.29,2026-02-01
+2026-01-23,SEG CARTAO PROTEGIDO,credito_uniclass_signature_2026_02.csv,16.39,2026-02-01
+2026-01-20,5M COMERCIO ATACADISTASAO PAULOBR,credito_uniclass_signature_2026_02.csv,215.38,2026-02-01
+2026-01-19,PAGAMENTO COM SALDO,credito_uniclass_signature_2026_02.csv,-6672.34,2026-02-01
+2026-01-17,TRIMAIS IISAO PAULOBR,credito_uniclass_signature_2026_02.csv,150.07,2026-02-01
+2026-01-14,TOKIO MARINE*AUTOSAO PAULOBR,credito_uniclass_signature_2026_02.csv,235.45,2026-02-01
+2026-01-10,UBER *TRIP HELP.UBER.COMSAO PAULOBR,credito_uniclass_signature_2026_02.csv,8.36,2026-02-01
+2026-01-10,DL*GOOGLE YouTubSAO PAULOBR,credito_uniclass_signature_2026_02.csv,26.9,2026-02-01
+2025-12-31,ATACADAOSAO PAULOBR,credito_uniclass_signature_2026_02.csv,126.54,2026-02-01
+2025-12-31,LOCALIZA RAC ACTAT1SAO PAULOBR,credito_uniclass_signature_2026_02.csv,385.9,2026-02-01
+2025-12-30,DROGARIA SAO PAULO 194SAO PAULOBR,credito_uniclass_signature_2026_02.csv,99.02,2026-02-01
+2025-12-29,Turbi FechamentoSao PauloBR,credito_uniclass_signature_2026_02.csv,103.8,2026-02-01
+2025-12-27,TurbiSao PauloBR,credito_uniclass_signature_2026_02.csv,111.01,2026-02-01
+2025-12-24,RW NEGOCIOS COMERCIAISGUARULHOSBR,credito_uniclass_signature_2026_02.csv,133.0,2026-02-01
+2025-12-24,LOJAS AMERICANAS 256GUARULHOSBR,credito_uniclass_signature_2026_02.csv,83.38,2026-02-01
+2025-12-24,HNA*OBOTICARIOGUARULHOSBR,credito_uniclass_signature_2026_02.csv,58.36,2026-02-01
+2025-12-24,CENTAURO CE187GUARULHOSBR,credito_uniclass_signature_2026_02.csv,59.99,2026-02-01
+2025-12-22,TurbiSao PauloBR,credito_uniclass_signature_2026_02.csv,187.02,2026-02-01
+2025-12-18,DROGARIA SAO PAULO 194SAO PAULOBR,credito_uniclass_signature_2026_02.csv,121.16,2026-02-01
+2025-12-17,DROGASIL3462SAO PAULOBR,credito_uniclass_signature_2026_02.csv,73.74,2026-02-01
+2025-12-06,MP*BMUTILIDADESSO PAULOBR,credito_uniclass_signature_2026_02.csv,185.0,2026-02-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_02.csv,30.71,2026-02-01
+2025-11-13,LocalizaBelo HorizontBR,credito_uniclass_signature_2026_02.csv,171.51,2026-02-01
+2025-11-08,LocalizaBelo HorizontBR,credito_uniclass_signature_2026_02.csv,137.81,2026-02-01
+2025-10-27,GMP COMERCIO DE ROUPASGUARULHOSBR,credito_uniclass_signature_2026_02.csv,101.65,2026-02-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_02.csv,170.33,2026-02-01
+2025-10-14,RI HAPPY BRINQUEDOS SASAO PAULOBR,credito_uniclass_signature_2026_02.csv,54.99,2026-02-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_02.csv,154.91,2026-02-01
+2026-03-08,"GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_03.csv,56.2,2026-03-01
+2026-03-08,"IOF INTERNACIONAL - GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_03.csv,1.97,2026-03-01
+2026-03-08,Serasa ExperianSao PauloBR,credito_uniclass_signature_2026_03.csv,23.9,2026-03-01
+2026-03-06,Google OneSAO PAULOBR,credito_uniclass_signature_2026_03.csv,96.99,2026-03-01
+2026-03-06,Google YouTube MemberSAO PAULOBR,credito_uniclass_signature_2026_03.csv,2.99,2026-03-01
+2026-03-05,THE WALT DISNEY COMPANY (SAO PAULOBR,credito_uniclass_signature_2026_03.csv,44.5,2026-03-01
+2026-03-02,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_03.csv,175.35,2026-03-01
+2026-03-02,REAL BRASIL ESPORTESSAO PAULOBR,credito_uniclass_signature_2026_03.csv,56.0,2026-03-01
+2026-03-02,NETFLIX ENTRETENIMENTOBARUERIBR,credito_uniclass_signature_2026_03.csv,20.9,2026-03-01
+2026-03-02,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_03.csv,132.67,2026-03-01
+2026-03-01,Google CLOUD 8QLVvSSAO PAULOBR,credito_uniclass_signature_2026_03.csv,39.8,2026-03-01
+2026-02-28,GLOBO*GloboplayRIO DE JANEIRBR,credito_uniclass_signature_2026_03.csv,22.9,2026-03-01
+2026-02-28,ELECTROLUX electrolux-679CuritibaBR,credito_uniclass_signature_2026_03.csv,59.42,2026-03-01
+2026-02-27,SEG CARTAO PROTEGIDO,credito_uniclass_signature_2026_03.csv,16.39,2026-03-01
+2026-02-26,PG *QUERO EDUCACAO SERSAO JOSE DOSBR,credito_uniclass_signature_2026_03.csv,539.38,2026-03-01
+2026-02-24,EBN*SPOTIFYCURITIBABR,credito_uniclass_signature_2026_03.csv,23.9,2026-03-01
+2026-02-24,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_03.csv,152.89,2026-03-01
+2026-02-20,TOKIO MARINE*AUTOSAO PAULOBR,credito_uniclass_signature_2026_03.csv,235.45,2026-03-01
+2026-02-18,PAGAMENTO COM SALDO,credito_uniclass_signature_2026_03.csv,-4159.45,2026-03-01
+2026-02-17,HIP.BERGAMINI LJ 2SAO PAULOBR,credito_uniclass_signature_2026_03.csv,356.54,2026-03-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_03.csv,303.0,2026-03-01
+2026-02-10,DL*GOOGLE YouTubSAO PAULOBR,credito_uniclass_signature_2026_03.csv,26.9,2026-03-01
+2026-01-23,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_03.csv,132.27,2026-03-01
+2026-01-17,TRIMAIS IISAO PAULOBR,credito_uniclass_signature_2026_03.csv,150.07,2026-03-01
+2025-12-31,ATACADAOSAO PAULOBR,credito_uniclass_signature_2026_03.csv,126.54,2026-03-01
+2025-12-31,LOCALIZA RAC ACTAT1SAO PAULOBR,credito_uniclass_signature_2026_03.csv,385.9,2026-03-01
+2025-12-30,DROGARIA SAO PAULO 194SAO PAULOBR,credito_uniclass_signature_2026_03.csv,99.02,2026-03-01
+2025-12-29,Turbi FechamentoSao PauloBR,credito_uniclass_signature_2026_03.csv,103.8,2026-03-01
+2025-12-27,TurbiSao PauloBR,credito_uniclass_signature_2026_03.csv,111.01,2026-03-01
+2025-12-24,RW NEGOCIOS COMERCIAISGUARULHOSBR,credito_uniclass_signature_2026_03.csv,133.0,2026-03-01
+2025-12-24,LOJAS AMERICANAS 256GUARULHOSBR,credito_uniclass_signature_2026_03.csv,83.38,2026-03-01
+2025-12-24,HNA*OBOTICARIOGUARULHOSBR,credito_uniclass_signature_2026_03.csv,58.36,2026-03-01
+2025-12-24,CENTAURO CE187GUARULHOSBR,credito_uniclass_signature_2026_03.csv,59.99,2026-03-01
+2025-12-22,TurbiSao PauloBR,credito_uniclass_signature_2026_03.csv,187.02,2026-03-01
+2025-12-18,DROGARIA SAO PAULO 194SAO PAULOBR,credito_uniclass_signature_2026_03.csv,121.16,2026-03-01
+2025-12-17,DROGASIL3462SAO PAULOBR,credito_uniclass_signature_2026_03.csv,73.74,2026-03-01
+2025-12-06,MP*BMUTILIDADESSO PAULOBR,credito_uniclass_signature_2026_03.csv,185.0,2026-03-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_03.csv,30.71,2026-03-01
+2025-11-13,LocalizaBelo HorizontBR,credito_uniclass_signature_2026_03.csv,171.51,2026-03-01
+2025-10-27,GMP COMERCIO DE ROUPASGUARULHOSBR,credito_uniclass_signature_2026_03.csv,101.65,2026-03-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_03.csv,170.33,2026-03-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_03.csv,154.91,2026-03-01
+2026-04-08,"GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_04.csv,54.0,2026-04-01
+2026-04-08,"IOF INTERNACIONAL - GITHUB, INC.GITHUB.COMUS",credito_uniclass_signature_2026_04.csv,1.89,2026-04-01
+2026-04-08,Serasa ExperianSao PauloBR,credito_uniclass_signature_2026_04.csv,23.9,2026-04-01
+2026-04-06,Google OneSAO PAULOBR,credito_uniclass_signature_2026_04.csv,96.99,2026-04-01
+2026-04-06,Google YouTube MemberSAO PAULOBR,credito_uniclass_signature_2026_04.csv,2.99,2026-04-01
+2026-04-05,POSTO DE SERV DIESELMASAO PAULOBR,credito_uniclass_signature_2026_04.csv,100.0,2026-04-01
+2026-04-05,PapaleguaSAO PAULOBR,credito_uniclass_signature_2026_04.csv,10.0,2026-04-01
+2026-04-05,THE WALT DISNEY COMPANY (SAO PAULOBR,credito_uniclass_signature_2026_04.csv,44.5,2026-04-01
+2026-04-02,CONSORCIO SHOP GUARULHGUARULHOSBR,credito_uniclass_signature_2026_04.csv,18.0,2026-04-01
+2026-04-02,LOJAS AMERICANAS 246GUARULHOSBR,credito_uniclass_signature_2026_04.csv,114.98,2026-04-01
+2026-04-02,LOJAS AMERICANAS 246GUARULHOSBR,credito_uniclass_signature_2026_04.csv,183.83,2026-04-01
+2026-04-02,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_04.csv,176.09,2026-04-01
+2026-04-02,NETFLIX.COMSAO PAULOBR,credito_uniclass_signature_2026_04.csv,20.9,2026-04-01
+2026-04-01,AWS BrazilSao PauloBR,credito_uniclass_signature_2026_04.csv,158.82,2026-04-01
+2026-04-01,Google CLOUD wWzxPNSAO PAULOBR,credito_uniclass_signature_2026_04.csv,43.7,2026-04-01
+2026-03-31,GLOBO*GloboplayRIO DE JANEIRBR,credito_uniclass_signature_2026_04.csv,22.9,2026-04-01
+2026-03-31,SEG CARTAO PROTEGIDO,credito_uniclass_signature_2026_04.csv,16.39,2026-04-01
+2026-03-28,LUIZ ANTONIO PINTO RESAO PAULOBR,credito_uniclass_signature_2026_04.csv,55.0,2026-04-01
+2026-03-24,EBN         *SPOTIFYCURITIBABR,credito_uniclass_signature_2026_04.csv,23.9,2026-04-01
+2026-03-22,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_04.csv,79.63,2026-04-01
+2026-03-21,5M COMERCIO ATACADISTASAO PAULOBR,credito_uniclass_signature_2026_04.csv,42.15,2026-04-01
+2026-03-21,PONTO DA ESFIHASAO PAULOBR,credito_uniclass_signature_2026_04.csv,56.0,2026-04-01
+2026-03-18,TOKIO MARINE*AUTOSAO PAULOBR,credito_uniclass_signature_2026_04.csv,235.45,2026-04-01
+2026-03-15,ChurrascariabelaSAO PAULOBR,credito_uniclass_signature_2026_04.csv,460.45,2026-04-01
+2026-03-14,PAGAMENTO COM SALDO,credito_uniclass_signature_2026_04.csv,-5027.41,2026-04-01
+2026-03-13,LEROY MERLINSAO PAULOBR,credito_uniclass_signature_2026_04.csv,123.49,2026-04-01
+2026-03-10,DL*GOOGLE YouTubSAO PAULOBR,credito_uniclass_signature_2026_04.csv,26.9,2026-04-01
+2026-03-02,REAL BRASIL ESPORTESSAO PAULOBR,credito_uniclass_signature_2026_04.csv,56.0,2026-04-01
+2026-02-24,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_04.csv,152.87,2026-04-01
+2026-02-17,HIP.BERGAMINI LJ 2SAO PAULOBR,credito_uniclass_signature_2026_04.csv,356.54,2026-04-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_04.csv,303.0,2026-04-01
+2026-01-23,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_04.csv,132.27,2026-04-01
+2025-12-31,LOCALIZA RAC ACTAT1SAO PAULOBR,credito_uniclass_signature_2026_04.csv,385.9,2026-04-01
+2025-12-29,Turbi FechamentoSao PauloBR,credito_uniclass_signature_2026_04.csv,103.8,2026-04-01
+2025-12-27,TurbiSao PauloBR,credito_uniclass_signature_2026_04.csv,111.01,2026-04-01
+2025-12-24,HNA*OBOTICARIOGUARULHOSBR,credito_uniclass_signature_2026_04.csv,58.36,2026-04-01
+2025-12-24,CENTAURO CE187GUARULHOSBR,credito_uniclass_signature_2026_04.csv,59.99,2026-04-01
+2025-12-22,TurbiSao PauloBR,credito_uniclass_signature_2026_04.csv,187.02,2026-04-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_04.csv,30.71,2026-04-01
+2025-10-27,GMP COMERCIO DE ROUPASGUARULHOSBR,credito_uniclass_signature_2026_04.csv,101.65,2026-04-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_04.csv,170.33,2026-04-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_04.csv,154.91,2026-04-01
+2026-04-20,CASTELO PARK AQUACESARIO LANGEBR,credito_uniclass_signature_2026_05.csv,32.66,2026-05-01
+2026-03-22,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_05.csv,79.62,2026-05-01
+2026-03-13,LEROY MERLINSAO PAULOBR,credito_uniclass_signature_2026_05.csv,123.48,2026-05-01
+2026-03-02,REAL BRASIL ESPORTESSAO PAULOBR,credito_uniclass_signature_2026_05.csv,56.0,2026-05-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_05.csv,303.0,2026-05-01
+2025-12-29,Turbi FechamentoSao PauloBR,credito_uniclass_signature_2026_05.csv,103.8,2026-05-01
+2025-12-27,TurbiSao PauloBR,credito_uniclass_signature_2026_05.csv,111.01,2026-05-01
+2025-12-24,HNA*OBOTICARIOGUARULHOSBR,credito_uniclass_signature_2026_05.csv,58.36,2026-05-01
+2025-12-22,TurbiSao PauloBR,credito_uniclass_signature_2026_05.csv,187.02,2026-05-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_05.csv,30.71,2026-05-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_05.csv,170.33,2026-05-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_05.csv,154.91,2026-05-01
+2026-04-20,CASTELO PARK AQUACESARIO LANGEBR,credito_uniclass_signature_2026_06.csv,32.7,2026-06-01
+2026-04-17,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_06.csv,174.61,2026-06-01
+2026-04-17,TOKIO MARINE*AUTOSAO PAULOBR,credito_uniclass_signature_2026_06.csv,235.45,2026-06-01
+2026-04-17,PAGAMENTO COM SALDO,credito_uniclass_signature_2026_06.csv,-3717.83,2026-06-01
+2026-04-17,Desconto em Fatura,credito_uniclass_signature_2026_06.csv,-300.0,2026-06-01
+2026-04-10,DL*GOOGLE YouTubSAO PAULOBR,credito_uniclass_signature_2026_06.csv,26.9,2026-06-01
+2026-03-22,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_06.csv,79.62,2026-06-01
+2026-03-13,LEROY MERLINSAO PAULOBR,credito_uniclass_signature_2026_06.csv,123.48,2026-06-01
+2026-03-02,REAL BRASIL ESPORTESSAO PAULOBR,credito_uniclass_signature_2026_06.csv,56.0,2026-06-01
+2026-02-26,PG *QUERO EDUCACAO SERSAO JOSE DOSBR,credito_uniclass_signature_2026_06.csv,-539.38,2026-06-01
+2026-02-24,ATACADAO 060 ASSAO PAULOBR,credito_uniclass_signature_2026_06.csv,152.87,2026-06-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_06.csv,303.0,2026-06-01
+2025-12-29,Turbi FechamentoSao PauloBR,credito_uniclass_signature_2026_06.csv,103.8,2026-06-01
+2025-12-27,TurbiSao PauloBR,credito_uniclass_signature_2026_06.csv,111.01,2026-06-01
+2025-12-24,HNA*OBOTICARIOGUARULHOSBR,credito_uniclass_signature_2026_06.csv,58.36,2026-06-01
+2025-12-24,CENTAURO CE187GUARULHOSBR,credito_uniclass_signature_2026_06.csv,59.99,2026-06-01
+2025-12-22,TurbiSao PauloBR,credito_uniclass_signature_2026_06.csv,187.02,2026-06-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_06.csv,30.71,2026-06-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_06.csv,170.33,2026-06-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_06.csv,154.91,2026-06-01
+2026-03-02,REAL BRASIL ESPORTESSAO PAULOBR,credito_uniclass_signature_2026_07.csv,56.0,2026-07-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_07.csv,303.0,2026-07-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_07.csv,30.71,2026-07-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_07.csv,170.33,2026-07-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_07.csv,154.91,2026-07-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_08.csv,303.0,2026-08-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_08.csv,30.71,2026-08-01
+2025-10-15,UNIDAS LOCADORA SPSTSAO PAULOBR,credito_uniclass_signature_2026_08.csv,170.33,2026-08-01
+2025-09-04,HOTMART AIPROEXPBELO HORIZONTBR,credito_uniclass_signature_2026_08.csv,154.91,2026-08-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_09.csv,303.0,2026-09-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_09.csv,30.71,2026-09-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_10.csv,303.0,2026-10-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_10.csv,30.71,2026-10-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_11.csv,303.0,2026-11-01
+2025-11-28,KIWIFY*PreparacaoUruguaianaBR,credito_uniclass_signature_2026_11.csv,30.71,2026-11-01
+2026-02-12,ESPACO SUSAN PIERSAO PAULOBR,credito_uniclass_signature_2026_12.csv,303.0,2026-12-01
+2026-02-07,Controle de saldo,credito_uniclass_black_2026_01.csv,0.0,2026-01-01
+2026-01-09,LOCALIZA RENT A CA01/10,credito_uniclass_black_2026_01.csv,500.0,2026-01-01
+2026-02-11,REDE CONFIANCASAO PAULOBRA,credito_uniclass_black_2026_02.csv,50.0,2026-02-01
+2026-02-11,Propig *MELO 2 COMERCIsao PauloBRA,credito_uniclass_black_2026_02.csv,178.0,2026-02-01
+2026-02-11,NSA I POSTO DE ABASTECSAO PAULOBRA,credito_uniclass_black_2026_02.csv,89.26,2026-02-01
+2026-01-25,REDE CONFIAN-CT        SAO PAULO     BRA,credito_uniclass_black_2026_02.csv,50.0,2026-02-01
+2026-01-22,REDE CONFIAN-CT        SAO PAULO     BRA,credito_uniclass_black_2026_02.csv,100.0,2026-02-01
+2026-01-20,REDE CONFIAN-CT        SAO PAULO     BRA,credito_uniclass_black_2026_02.csv,100.0,2026-02-01
+2026-01-20,PAGAMENTO EFETUADO,credito_uniclass_black_2026_02.csv,-500.0,2026-02-01
+2026-01-13,PUNTO  *AUTO POSTO CE  SAO PAULO     BRA,credito_uniclass_black_2026_02.csv,221.53,2026-02-01
+2026-01-09,LOCALIZA RENT A CA02/10SAO PAULO     BRA,credito_uniclass_black_2026_02.csv,500.0,2026-02-01
+2026-03-11,ZUL 1 cartao 1Z3KA9SAO PAULOBRA,credito_uniclass_black_2026_03.csv,6.95,2026-03-01
+2026-03-09,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_03.csv,100.0,2026-03-01
+2026-03-07,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_03.csv,100.0,2026-03-01
+2026-03-04,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_03.csv,100.0,2026-03-01
+2026-02-28,Google YouTubeSAO PAULOBRA,credito_uniclass_black_2026_03.csv,14.9,2026-03-01
+2026-02-22,abastec*abastece aiSao PauloBRA,credito_uniclass_black_2026_03.csv,207.73,2026-03-01
+2026-02-21,PapaleguaSAO PAULOBRA,credito_uniclass_black_2026_03.csv,50.0,2026-03-01
+2026-02-20,PAGAMENTO DEBITO AUTOMATICO,credito_uniclass_black_2026_03.csv,-1288.79,2026-03-01
+2026-02-19,POSTO DE SERV DIESELMASAO PAULOBRA,credito_uniclass_black_2026_03.csv,100.0,2026-03-01
+2026-02-17,POSTO SAO JOAQUIMGUARULHOSBRA,credito_uniclass_black_2026_03.csv,50.0,2026-03-01
+2026-02-16,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_03.csv,100.0,2026-03-01
+2026-02-15,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_03.csv,100.0,2026-03-01
+2026-02-13,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_03.csv,100.0,2026-03-01
+2026-02-11,Propig *MELO 2 COMERCIsao PauloBRA,credito_uniclass_black_2026_03.csv,178.0,2026-03-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_03.csv,500.0,2026-03-01
+2026-04-09,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_04.csv,231.48,2026-04-01
+2026-04-04,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_04.csv,100.0,2026-04-01
+2026-03-31,abastec*abastece aiSao PauloBRA,credito_uniclass_black_2026_04.csv,100.0,2026-04-01
+2026-03-28,abastec*abastece aiSao PauloBRA,credito_uniclass_black_2026_04.csv,100.0,2026-04-01
+2026-03-24,abastec*abastece aiSao PauloBRA,credito_uniclass_black_2026_04.csv,100.0,2026-04-01
+2026-03-24,POSTO PRINCESA DO JACSAO PAULOBRA,credito_uniclass_black_2026_04.csv,50.0,2026-04-01
+2026-03-21,AutopostoboxterSAO PAULOBRA,credito_uniclass_black_2026_04.csv,50.0,2026-04-01
+2026-03-20,PAGAMENTO DEBITO AUTOMATICO,credito_uniclass_black_2026_04.csv,-1707.58,2026-04-01
+2026-03-18,ZUL 1 cartao 1ZMZ4WSAO PAULOBRA,credito_uniclass_black_2026_04.csv,6.95,2026-04-01
+2026-03-18,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_04.csv,100.0,2026-04-01
+2026-03-12,ABASTEC*abastece aiSao PauloBRA,credito_uniclass_black_2026_04.csv,100.0,2026-04-01
+2026-02-11,Propig *MELO 2 COMERCIsao PauloBRA,credito_uniclass_black_2026_04.csv,178.0,2026-04-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_04.csv,500.0,2026-04-01
+2026-02-11,Propig *MELO 2 COMERCIsao PauloBRA,credito_uniclass_black_2026_05.csv,178.0,2026-05-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_05.csv,500.0,2026-05-01
+2026-02-11,Propig *MELO 2 COMERCIsao PauloBRA,credito_uniclass_black_2026_06.csv,178.0,2026-06-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_06.csv,500.0,2026-06-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_07.csv,500.0,2026-07-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_08.csv,500.0,2026-08-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_09.csv,500.0,2026-09-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_10.csv,500.0,2026-10-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_11.csv,500.0,2026-11-01
+2026-01-09,LOCALIZA RENT A CAR -V SAO PAULO     BRA,credito_uniclass_black_2026_12.csv,500.0,2026-12-01

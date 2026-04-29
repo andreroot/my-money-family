@@ -5,6 +5,7 @@ from datetime import datetime, date
 class CustoSchema(BaseModel):
     dt_credito: date = Field(alias="dt_credito")
     descricao: str = Field(alias="descricao")
+    nome_arquivo: str = Field(alias="nome_arquivo")
     valor_credito: float = Field(alias="valor_credito")
     data_base: date
 
@@ -18,7 +19,6 @@ class CustoSchema(BaseModel):
     def parse_data_base(cls, v):
         if isinstance(v, date):
             return v
-        print(v)
         return datetime.strptime(v, "%d/%m/%Y").date()
 
 def model_data(df):
@@ -30,10 +30,11 @@ def model_data(df):
     # Renomeie as colunas conforme o modelo Pydantic
     # df['valor'] = df['valor (R$)']
     
-    df = df[['data', 'lançamento', 'valor', 'data_base']].rename(columns={
+    df = df[['data', 'lançamento', 'valor', 'data_base','nome_arquivo']].rename(columns={
         "data": "dt_credito",
         "lançamento": "descricao",
         "valor": "valor_credito",
+        "nome_arquivo": "nome_arquivo"
 
     })
     

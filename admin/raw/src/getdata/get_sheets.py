@@ -16,6 +16,7 @@ def connect():
     return gc
 
 def get_depara_tipo_custo():
+    from generate.generate_parquet import generate_parquet_categoria, generate_json_categoria
 
     # print("DEFINIÇÃO DE TIPO DE CUSTO","\n")
 
@@ -33,5 +34,9 @@ def get_depara_tipo_custo():
     list_tp = dftype[['de_para','valor']].values.tolist()
 
     dftype[['de_para','valor']].to_json("./output/depara_csv.json", orient="records", force_ascii=False, indent=2)
+
+    generate_parquet_categoria(dftype[['de_para','valor']],'depara_csv')
+
+    generate_json_categoria(list_tp, 'depara_csv')
 
     return list_tp
