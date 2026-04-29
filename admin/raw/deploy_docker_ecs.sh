@@ -10,6 +10,7 @@
 # cp ~/.ssh/my-chave-gcp-devsamelo2.json my-chave-gcp-devsamelo2.json
 
 # export GOOGLE_APPLICATION_CREDENTIALS=~/.ssh/my-chave-gcp-devsamelo2.json
+# export OPENAI_API_KEY=
 
 # docker image ls
 
@@ -38,7 +39,7 @@ cd /home/andre/projeto/my-money-family/admin/raw
 
 cp ~/.ssh/my-chave-gcp-devsamelo2.json my-chave-gcp-devsamelo2.json
 
-docker compose build
+docker compose build --no-cache
 
 # ==== TAG ====
 echo "[3/4] Criando tag para o ECR..."
@@ -60,9 +61,9 @@ echo "   $AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com/$REPO_NAME:$IMAGE_TAG
 echo "Atualizando arquivos no S3..."
 # aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/credito/2021" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "credito_2021_*.xls"
 # aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/credito/2021" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "credito_2021_*.xls"
-aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "custo_*.xls"
-aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "credito_uniclass_signature_*.csv"
-aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "credito_uniclass_black_*.csv"
+# aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "custo_*.xls"
+# aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "credito_uniclass_signature_*.csv"
+# aws s3 cp "/mnt/c/Users/andre/Documents/github/my-money-family/admin/etl/excel/" "s3://medalion-cust/raw/original/" --recursive --exclude "*" --include "credito_uniclass_black_*.csv"
 
 rm -rf /home/andre/projeto/my-money-family/admin/raw/my-chave-gcp-devsamelo2.json
 

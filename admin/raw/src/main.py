@@ -62,20 +62,23 @@ if __name__=='__main__':
             dfc = mc.main_credito(ano, False)
 
         # tasks = [pushout(dfd, ano), pulling(dfd, ano), stop(dfd, ano), pushout_cred(dfc, ano)]
+        
+        # gera credito somente custo schema defino no model
+        pushout_cred(dfc, ano)
 
-        with ThreadPoolExecutor(max_workers=4)  as executor:
-            # results = executor.map(lambda f: f.result(), tasks)
-            # for result in results:
-            #     print(result)
-            futures = [
-                executor.submit(pushout_cred, dfc, ano)
-            ]
-            for i, future in enumerate(futures, 1):
-                status = "running" if future.running() else "done" if future.done() else "pending"
-                print(f"Tarefa {i}: status = {status}", "\n")
-                if future.done():
-                    if future.exception():
-                        print(f"Tarefa {i}: erro -> {future.exception()}", "\n")
+        # with ThreadPoolExecutor(max_workers=4)  as executor:
+        #     # results = executor.map(lambda f: f.result(), tasks)
+        #     # for result in results:
+        #     #     print(result)
+        #     futures = [
+        #         executor.submit(pushout_cred, dfc, ano)
+        #     ]
+        #     for i, future in enumerate(futures, 1):
+        #         status = "running" if future.running() else "done" if future.done() else "pending"
+        #         print(f"Tarefa {i}: status = {status}", "\n")
+        #         if future.done():
+        #             if future.exception():
+        #                 print(f"Tarefa {i}: erro -> {future.exception()}", "\n")
 
     else:
 

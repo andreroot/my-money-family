@@ -11,6 +11,10 @@ ENV AWS_ACCESS_KEY_ID=
 ENV AWS_SECRET_ACCESS_KEY=
 ENV AWS_DEFAULT_REGION=us-east-1
 ENV OPENAI_API_KEY=
+ENV DIACONO_CONFIG_SOURCE=s3
+ENV DIACONO_S3_BUCKET=medalion-cust
+ENV DIACONO_S3_PREFIX=diacono_ia/resource
+ENV AWS_REGION=us-east-1
 
 # Instalar dependências do sistema (opcional, útil para bash, curl etc.)
 RUN apt-get update && apt-get install -y libreoffice
@@ -59,11 +63,11 @@ COPY requirements.txt .
 
 # Instalar dependências no sistema (não como user local)
 RUN pip install --no-cache-dir -r requirements.txt csvkit==1.0.7 xlrd==1.2.0
+RUN pip install --upgrade pip setuptools wheel
 RUN pip install git+https://github.com/andreroot/diacono-ia.git
 
 # Copiar código fonte e scripts
 COPY src/ ./src/
-COPY src/.env ./src/
 # copy shell script
 COPY etl_sh/ ./etl_sh/
 # Garantir que o entrypoint.sh seja executável

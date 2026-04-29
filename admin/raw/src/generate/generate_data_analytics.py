@@ -9,7 +9,7 @@ from transform.transform_cust import  func_generate_type_cust, func_generate_cal
 from transform.transform_receb import func_transform_receb
 
 from generate.generate_parquet import generate_parquet_analytics, generate_parquet_categoria
-from generate.generate_sheets import generate_analytics_sheets_stop, generate_analytics_sheets_pushout, generate_analytics_sheets_pushout_cred, generate_analytics_sheets_pulling
+from generate.generate_sheets import generate_analytics_sheets
 
 
 # TRANSFORMACAO DO DADOS DE SALDO 
@@ -26,7 +26,7 @@ def stop(df, ano):
     generate_parquet_analytics(df, 'stop_saldo', f'extract_saldo_transform_{ano}')
 
     # Abra a planilha pelo nome
-    generate_analytics_sheets_stop(df[['dt_receb', 'descricao', 'valor_saldo', 'data_base', 'process_time']], 
+    generate_analytics_sheets(df[['dt_receb', 'descricao', 'valor_saldo', 'data_base', 'process_time']], 
                                 ano, 
                                 'extract_saldo_transform')
 
@@ -57,7 +57,7 @@ def pushout(df, ano):
     generate_parquet_categoria(df[['descricao','tipo_custo']], 'categoria_deb')
     
     # Generate sheets a planilha pelo nome
-    generate_analytics_sheets_pushout(df[['dt_custo', 'descricao', 'valor_custo', 'data_base', 'process_time', 'tipo_custo', 'dept_custo', 'classificacao_custo', 'area_custo']], 
+    generate_analytics_sheets(df[['dt_custo', 'descricao', 'valor_custo', 'data_base', 'process_time', 'tipo_custo', 'dept_custo', 'classificacao_custo', 'area_custo']], 
                                         ano, 
                                         'extract_cust_transform')
 
@@ -80,7 +80,7 @@ def pulling(df, ano):
     generate_parquet_analytics(df, 'pulling_entrada', f'extract_receb_transform_{ano}')
 
     # Abra a planilha pelo nome
-    generate_analytics_sheets_pulling(df[['dt_receb', 'descricao',  'valor_receb', 'data_base', 'process_time', 'tipo_receb']], 
+    generate_analytics_sheets(df[['dt_receb', 'descricao',  'valor_receb', 'data_base', 'process_time', 'tipo_receb']], 
                                         ano, 
                                         'extract_receb_transform')
 
@@ -110,10 +110,10 @@ def pushout_cred(df, ano):
     generate_parquet_analytics(df, 'pushout_cred', f'extract_cred_transform_{ano}')
 
     # Generate depara processado via ia
-    generate_parquet_categoria(df[['descricao','tipo_custo']], 'categoria_cre')
+    generate_parquet_categoria(df[['descricao','tipo_credito']], 'categoria_cre')
 
     # Abra a planilha pelo nome
-    generate_analytics_sheets_pushout_cred(df[["dt_credito", "descricao", "valor_credito", "data_base", "process_time", "tipo_credito", "dept_credito", "classificacao_credito", "area_credito"]], 
+    generate_analytics_sheets(df[["dt_credito", "descricao", "valor_credito", "data_base", "nome_arquivo", "process_time", "tipo_credito", "dept_credito", "classificacao_credito", "area_credito"]], 
                                             ano, 
                                             'extract_cred_transform')
 

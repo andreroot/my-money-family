@@ -13,7 +13,7 @@ from model.model import model_data
 
 #gerar parquet apartir do csv
 from generate.generate_parquet import generate_parquet_debito
-from generate.generate_sheets import generate_analytics_sheets_deb
+from generate.generate_sheets import generate_analytics_sheets
 
 class Generate:
     
@@ -25,7 +25,10 @@ class Generate:
         # generate
         df = pd.DataFrame()
 
+        # leitura via csv baixado do s3
         df = read_csv_debito(ano)
+        
+        #leitura via parquet gerado historico
         #df = get_parquet_silver(f'extrato_{ano}','debito')
 
         # print(df.columns)
@@ -34,7 +37,7 @@ class Generate:
         generate_parquet_debito(df,ano)
 
         print("--> GERAR SHEETS GOOGLE RAW", "\n")
-        generate_analytics_sheets_deb(df, ano, "extrato")
+        generate_analytics_sheets(df, ano, "extrato")
 
         dfd = model_data(df)
         

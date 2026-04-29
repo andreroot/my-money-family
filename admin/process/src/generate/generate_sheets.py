@@ -10,20 +10,6 @@ def connect():
     gc = gspread.service_account(filename=os.environ["GOOGLE_APPLICATION_CREDENTIALS"])
 
     return gc
-
-def extract_data_from_sheets(sheet_name="extrato_2025", tab_name="extract_cust_transform"):
- 
-    # Abra a planilha pelo nome
-    sh = connect().open(sheet_name)
-
-    worksheet = sh.worksheet(tab_name)  # ou sh.worksheet("NomeDaAba")
-
-    # Lê os dados como DataFrame
-    df = get_as_dataframe(worksheet, evaluate_formulas=True)
-
-    print(f"TOTAL DE LINHAS EXTRACT: {len(df)} / FILE: {tab_name}", "\n")
-
-    return df
     
 def generate_analytics_sheets(df, sheets="resumo financeiro", tab="previsao_plano_financeiro"):
     # Abra a planilha pelo nome

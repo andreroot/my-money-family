@@ -2,10 +2,11 @@ import pandas as pd
 import os
 import datetime as dt  
 import re  
+from pathlib import Path
 
 def func_generate_calender(df):
 
-    # print("DEFINIÇÃO DE CALENDAR","\n")
+    print("DEFINIÇÃO DE CALENDAR","\n")
 
 
     df['week_br'] = pd.to_datetime(df["dt_custo"]).dt.day_name()
@@ -20,10 +21,10 @@ def func_generate_calender(df):
 
 def func_generate_depto_cust(df):
 
-    # print("DEFINIÇÃO DE DEPARTAMENTO DE CUSTO","\n")
+    print("DEFINIÇÃO DE DEPARTAMENTO DE CUSTO","\n")
 
 
-    df["dept_custo"]=df.apply(lambda x: ''.join(re.findall('^\w+',x["tipo_custo"])) if x["tipo_custo"]!=None else None, axis=1)
+    df["dept_custo"]=df.apply(lambda x: ''.join(re.findall('^\w|\W|[a-zA-Z]+',x["tipo_custo"])) if x["tipo_custo"]!=None else None, axis=1)
   
     lista_tp=['#2024_2023','igreja','boleto','banco','claro','ajuda','emprestimo','cartao','net','financiamento','gas','luz','Taxa_banco','escola_futebol','juros','celular','transporte','transporte_pub','#2022','enel','carro','saque','comgas','oferta','sabesp','doação','aplicacao','seminario','cartão','creche','poupança','psicologa','ceforte','sptransp','escola','poupanca']
 
@@ -145,53 +146,63 @@ def func_generate_depto_cust(df):
 def func_generate_type_cust(df, ano):
 
 
-    def func_depara_sheets(df):
+    def func_depara(df):
         from getdata.get_sheets import get_depara_tipo_custo
-        print(f"ETAPA 1.1 - SHEETS - LER DF TOTAL: {len(df)}", "\n")
+        from getdata.get_json import get_json_silver
+
+        print(f"ETAPA 1.1 - JSON - LER DF TOTAL: {len(df)}", "\n")
         # --> list_depara_legado
         #--> df original aplicar depara csv - sheets
 
-        list_depara_sheets = get_depara_tipo_custo()
+        # list_depara_json = get_depara_tipo_custo()
+        list_depara_json = get_json_silver(json_file="de_para", tipo_docu="file")
 
-        df["tipo_custo"] = df.apply(lambda x: next((y[1] for y in list_depara_sheets if y[0] in x["descricao"]), None), axis=1)
+        df["tipo_custo"] = df.apply(lambda x: next((y[1] for y in list_depara_json if y[0] in x["descricao"]), None), axis=1)
 
-        print(f"ETAPA 1.2 - SHEETS -  LER DF APOS CATEGORIZAR TIPO DE CUSTO - TOTAL DE NULO: {len(df[df['tipo_custo'].isnull()])}", "\n")
+        print(f"ETAPA 1.2 - JSON -  LER DF APOS CATEGORIZAR TIPO DE CUSTO - TOTAL DE NULO: {len(df[df['tipo_custo'].isnull()])}", "\n")
 
         return df
         
 
-    def func_legado(df, ano):
-        from getdata.get_parquet import get_parquet_silver
-        from generate.generate_parquet import generate_parquet_categoria
+    # def func_legado(df, ano):
+    #     from getdata.get_parquet import get_parquet_silver
 
-        df1 = df[df['tipo_custo'].isnull()].copy()
-        print(f"ETAPA 2.1 - PARQUET|CUSTO -  LER DF TOTAL:  {len(df1)}", "\n")
-        # --> list_depara_csv
-        # Filtrar apenas linhas onde tipo_custo está nulo
+    #     df1 = df[df['tipo_custo'].isnull()].copy()
+    #     print(f"ETAPA 2.1 - PARQUET|CUSTO -  LER DF TOTAL:  {len(df1)}", "\n")
+    #     # --> list_depara_csv
+    #     # Filtrar apenas linhas onde tipo_custo está nulo
 
-        # --> LISTAGEM DE TIPOS CATEGORIZADOS NO PARQUET CUSTO(extract_cust_transform_ano)
-        dfl = get_parquet_silver(f'extract_cust_transform_{ano}','analytics_pushout_saida')
-        dfl[['descricao','tipo_custo']].to_json("./output/depara_legado.json", orient="records", force_ascii=False, indent=2)   
+    #     # --> LISTAGEM DE TIPOS CATEGORIZADOS NO PARQUET CUSTO(extract_cust_transform_ano)
+    #     dfl = get_parquet_silver(f'extract_cust_transform_{ano}','analytics_pushout_saida')
+    #     dfl[['descricao','tipo_custo']].to_json("./output/depara_legado.json", orient="records", force_ascii=False, indent=2)   
         
-        # gerado listagem de categorias e aplicar mno dataframe recebeido
-        list_depara_legado = dfl[['descricao','tipo_custo']].values.tolist()
-        #zerar dataframe para descarregar memoria
-        dfl = pd.DataFrame()
+    #     # gerado listagem de categorias e aplicar mno dataframe recebeido
+    #     list_depara_legado = dfl[['descricao','tipo_custo']].values.tolist()
+    #     #zerar dataframe para descarregar memoria
+    #     dfl = pd.DataFrame()
 
-        df1["tipo_custo"] = df1.apply(lambda x: next((y[1] for y in list_depara_legado if y[0] in x["descricao"]), None), axis=1)
+    #     df1["tipo_custo"] = df1.apply(lambda x: next((y[1] for y in list_depara_legado if y[0] in x["descricao"]), None), axis=1)
 
-        print(f"ETAPA 2.2 - PARQUET|CUSTO - LER DF APOS CATEGORIZAR TIPO DE CUSTO - TOTAL DE NULO: {len(df1[df1['tipo_custo'].isnull()])}", "\n")
+    #     print(f"ETAPA 2.2 - PARQUET|CUSTO - LER DF APOS CATEGORIZAR TIPO DE CUSTO - TOTAL DE NULO: {len(df1[df1['tipo_custo'].isnull()])}", "\n")
 
-        return df1
+    #     return df1
 
 
     def func_diacono_ia(df):
         from diacono_categ.agent import classificar_com_ia
         from dotenv import load_dotenv
-        from generate.generate_parquet import generate_parquet_categoria
 
+        from generate.generate_parquet import generate_json_categoria
 
-        load_dotenv()
+        env_path = Path(__file__).resolve().parents[1] / ".env"
+        load_dotenv(dotenv_path=env_path)
+
+        if not os.getenv("OPENAI_API_KEY"):
+            raise EnvironmentError(
+                f"Variavel OPENAI_API_KEY nao encontrada. Verifique o arquivo .env em: {env_path}"
+            )
+
+        print("passo1 - IA - DEFINIÇÃO DE TIPO DE CUSTO", "\n")
 
         df2 = pd.DataFrame()
 
@@ -201,10 +212,15 @@ def func_generate_type_cust(df, ano):
         # --> gerar lista de descrições nulas apartir do dataframe 
         lista_descricao_df = df2["descricao"].drop_duplicates().values.tolist()
 
-        categoria=[classificar_com_ia(l) for l in lista_descricao_df]
+        # categoria=[classificar_com_ia(lista_descricao_df) for l in lista_descricao_df]
+
+        categoria = classificar_com_ia(lista_descricao_df)
 
         # gerado uma listagem de pares de tipo de custo e categoria
         list_diacono_ia = [[ item['original'], item['categoria']] for item in categoria]
+        
+        #gravar json no S3
+        generate_json_categoria(list_diacono_ia, 'diacono-ia')
 
         df2["tipo_custo"] = df2.apply(lambda x: next((y[1] for y in list_diacono_ia if y[0] in x["descricao"]), None), axis=1)
 
@@ -215,18 +231,21 @@ def func_generate_type_cust(df, ano):
     df["tipo_custo"]=None
 
     dfd  = pd.DataFrame()
-    dfd = func_depara_sheets(df)
+    # dfd = func_depara(df)
+    # print(len(dfd))
     
     # dfd_2 = func_legado(dfd, ano)
     # dfd_2[~dfd_2['tipo_custo'].isnull()]
 
-    dfd_3 = func_diacono_ia(dfd)
+    dfd = func_diacono_ia(df)
+    print(dfd.shape)
 
-    df = pd.DataFrame()
-    df = pd.concat([dfd[~dfd['tipo_custo'].isnull()],dfd_3[~dfd_3['tipo_custo'].isnull()]],ignore_index=True)
+    # df = pd.DataFrame()
+    # df = pd.concat([dfd[~dfd['tipo_custo'].isnull()],dfd_3[~dfd_3['tipo_custo'].isnull()]],ignore_index=True)
+    print(len(df))
 
-    dfd  = pd.DataFrame()
-    dfd_2 = pd.DataFrame()
-    dfd_3  = pd.DataFrame()
+    # dfd  = pd.DataFrame()
+    # dfd_2 = pd.DataFrame()
+    # dfd_3  = pd.DataFrame()
 
-    return df
+    return dfd
