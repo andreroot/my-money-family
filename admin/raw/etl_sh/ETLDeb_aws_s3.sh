@@ -69,9 +69,10 @@ for file in ./output/custo_${ANO}_*.xls; do
 done
 
 
-
+# Caminhos S3
 S3_BUCKET_BRONZE="s3://medalion-cust/bronze"
 
-aws s3 cp "$CSV_SAIDA" "$S3_BUCKET_BRONZE/extrato_${ANO}.csv"
+aws s3 sync "./output/" "$S3_BUCKET_BRONZE/" --exclude "*" --include "extrato_${ANO}.csv" 
+#"$CSV_SAIDA" "$S3_BUCKET_BRONZE/extrato_${ANO}.csv"
 
 echo "Conversão finalizada. Arquivo gerado: $S3_BUCKET_BRONZE/extrato_${ANO}.csv"

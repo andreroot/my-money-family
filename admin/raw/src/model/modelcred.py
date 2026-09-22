@@ -5,6 +5,7 @@ from datetime import datetime, date
 class CustoSchema(BaseModel):
     dt_credito: date = Field(alias="dt_credito")
     descricao: str = Field(alias="descricao")
+    parcelamento: str = Field(alias="parcelamento")
     nome_arquivo: str = Field(alias="nome_arquivo")
     valor_credito: float = Field(alias="valor_credito")
     data_base: date
@@ -13,13 +14,25 @@ class CustoSchema(BaseModel):
     def parse_date(cls, v):
         if isinstance(v, date):
             return v
-        return datetime.strptime(v, "%d/%m/%Y").date()
+        v = str(v).strip()
+        for fmt in ("%d/%m/%Y", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+            try:
+                return datetime.strptime(v, fmt).date()
+            except ValueError:
+                continue
+        raise ValueError(f"Formato de data não reconhecido: {v}")
     
     @validator('data_base', pre=True)
-    def parse_data_base(cls, v):
+    def parse_date(cls, v):
         if isinstance(v, date):
             return v
-        return datetime.strptime(v, "%d/%m/%Y").date()
+        v = str(v).strip()
+        for fmt in ("%d/%m/%Y", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+            try:
+                return datetime.strptime(v, fmt).date()
+            except ValueError:
+                continue
+        raise ValueError(f"Formato de data não reconhecido: {v}")
 
 def model_data(df):
     # Carregue o CSV
@@ -30,13 +43,16 @@ def model_data(df):
     # Renomeie as colunas conforme o modelo Pydantic
     # df['valor'] = df['valor (R$)']
     
-    df = df[['data', 'lançamento', 'valor', 'data_base','nome_arquivo']].rename(columns={
+    df = df[['data', 'lançamento', 'parcelamento', 'valor', 'data_base','nome_arquivo']].rename(columns={
         "data": "dt_credito",
         "lançamento": "descricao",
+        "parcelamento": "parcelamento",
         "valor": "valor_credito",
         "nome_arquivo": "nome_arquivo"
 
     })
+
+    # data;lançamento;parcelamento;valor;titularidade;nome;tipo_cartao;numero_cartao;nome_arquivo;data_base
     
     # print(df.columns)
     

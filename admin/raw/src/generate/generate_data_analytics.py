@@ -113,7 +113,7 @@ def pushout_cred(df, ano):
     generate_parquet_categoria(df[['descricao','tipo_credito']], 'categoria_cre')
 
     # Abra a planilha pelo nome
-    generate_analytics_sheets(df[["dt_credito", "descricao", "valor_credito", "data_base", "nome_arquivo", "process_time", "tipo_credito", "dept_credito", "classificacao_credito", "area_credito"]], 
+    generate_analytics_sheets(df[["dt_credito", "descricao", "valor_credito", "parcelamento", "data_base", "nome_arquivo", "process_time", "tipo_credito", "dept_credito", "classificacao_credito", "area_credito"]], 
                                             ano, 
                                             'extract_cred_transform')
 
